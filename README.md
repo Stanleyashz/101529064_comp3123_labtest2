@@ -4,7 +4,7 @@ COMP 3123 – Full Stack Development I – Lab Test 2
 
 A React weather app that shows the **current weather** and a **5-day forecast** for any city, using live data from the OpenWeatherMap API.
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:** https://101529064-comp3123-labtest2.vercel.app
 
 ## API Used
 
