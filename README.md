@@ -83,22 +83,22 @@ src/
 ## Screenshots
 
 ### Current weather (Toronto)
-![Toronto](screenshots/toronto.png)
+<img src="https://raw.githubusercontent.com/Stanleyashz/101529064_comp3123_labtest2/main/screenshots/toronto.png" alt="Toronto" width="800" />
 
 ### Searching another city
-![Search](screenshots/search.png)
+<img src="https://raw.githubusercontent.com/Stanleyashz/101529064_comp3123_labtest2/main/screenshots/search.png" alt="Search" width="800" />
 
 ### Fahrenheit toggle
-![Fahrenheit](screenshots/fahrenheit.png)
+<img src="https://raw.githubusercontent.com/Stanleyashz/101529064_comp3123_labtest2/main/screenshots/fahrenheit.png" alt="Fahrenheit" width="800" />
 
 ### City not found
-![Error](screenshots/error.png)
+<img src="https://raw.githubusercontent.com/Stanleyashz/101529064_comp3123_labtest2/main/screenshots/error.png" alt="Error" width="800" />
 
 ### Mobile view
-![Mobile](screenshots/mobile.png)
+<img src="https://raw.githubusercontent.com/Stanleyashz/101529064_comp3123_labtest2/main/screenshots/mobile.png" alt="Mobile" width="800" />
 
 ### Postman – current weather endpoint
-![Postman](screenshots/postman.png)
+<img src="https://raw.githubusercontent.com/Stanleyashz/101529064_comp3123_labtest2/main/screenshots/postman.png" alt="Postman" width="800" />
 
 ## Notes and Assumptions
 
